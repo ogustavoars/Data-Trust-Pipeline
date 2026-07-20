@@ -1,0 +1,19 @@
+# Ambiente Virtual Local
+.venv/
+venv/
+ENV/
+
+# Arquivos de Dados
+plugins/data/
+*.csv
+
+# Logs e Arquivos Temporários do Airflow / Python
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Banco de Dados e Credenciais Locais
+*.db
+standalone_admin_password.txt
