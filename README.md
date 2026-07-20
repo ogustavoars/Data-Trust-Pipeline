@@ -1,8 +1,5 @@
 # Sanar Data Trust — Garantia de Confiabilidade Analítica para a BU
-**Autor:** Gustavo Santana  
-
----
-
+ 
 ## Motivação do Negócio
 
 Toda vez que um painel de bordo no Metabase exibe um número inconsistente ou fora do fuso horário correto, a Unidade de Negócio da Sanar perde dinheiro. 
